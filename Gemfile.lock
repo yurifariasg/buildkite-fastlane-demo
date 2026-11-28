@@ -181,8 +181,8 @@ GEM
     term-ansicolor (1.0.7)
     terminal-notifier (1.6.3)
     terminal-table (1.4.5)
-    thread_safe (0.3.5)
-    tzinfo (1.2.2)
+    thread_safe (0.3.6)
+    tzinfo (1.2.10)
       thread_safe (~> 0.1)
     unf (0.1.4)
       unf_ext
